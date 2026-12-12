@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel",
+  "description": "Real-time usage metering, automated invoicing, and plan entitlements for modern software teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
